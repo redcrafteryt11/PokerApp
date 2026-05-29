@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Nicolas\\\\WebstormProjects\\\\PokerApp\" -Recurse -Force)",
+      "Bash(Select-Object -Property FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)",
+      "Bash(grep -E \"\\\\.\\(json|js|yml|yaml\\)$\")",
+      "Bash(npm info *)"
+    ]
+  }
+}
