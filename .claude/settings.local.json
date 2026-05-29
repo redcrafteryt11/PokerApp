@@ -5,7 +5,21 @@
       "Bash(Select-Object -Property FullName, PSIsContainer)",
       "Bash(Sort-Object FullName)",
       "Bash(grep -E \"\\\\.\\(json|js|yml|yaml\\)$\")",
-      "Bash(npm info *)"
+      "Bash(npm info *)",
+      "Bash(npm install *)",
+      "Bash(node -e \"require\\('electron-vite'\\); console.log\\('electron-vite OK'\\)\")",
+      "Bash(node -e \"require\\('react'\\); console.log\\('react OK'\\)\")",
+      "Bash(node -e \"require\\('electron'\\); console.log\\('electron OK'\\)\")",
+      "Bash(Remove-Item -Recurse -Force \"node_modules\\\\electron\")",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(node -e \"const e = require\\('electron'\\); console.log\\('electron path:', e\\)\" 2>&1)",
+      "PowerShell(node \"node_modules\\\\electron\\\\install.js\" 2>&1)",
+      "PowerShell(npx tsc --noEmit -p tsconfig.node.json 2>&1 | Select-Object -First 60)",
+      "PowerShell(npx tsc --noEmit -p tsconfig.node.json 2>&1 | Select-Object -First 80)",
+      "PowerShell(npx tsc --noEmit -p tsconfig.node.json 2>&1)",
+      "PowerShell(npx tsc --noEmit -p tsconfig.web.json 2>&1 | Select-Object -First 80)",
+      "PowerShell(npx tsc --noEmit -p tsconfig.web.json 2>&1 | Select-Object -First 60)",
+      "PowerShell(npx vitest run 2>&1)"
     ]
   }
 }

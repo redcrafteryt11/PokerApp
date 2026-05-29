@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  /* Background scale */
+  --color-bg: #000000;
+  --color-surface: #111111;
+  --color-surface-raised: #1a1a1a;
+  --color-border: #2a2a2a;
+  --color-border-subtle: #1a1a1a;
+
+  /* Typography */
+  --color-text-primary: #f5f5f5;
+  --color-text-secondary: #888888;
+  --color-text-muted: #555555;
+  --color-accent: #ffffff;
+
+  /* Semantic */
+  --color-success: #4ade80;
+  --color-danger: #f87171;
+  --color-warning: #facc15;
+
+  /* Card dimensions */
+  --card-width-sm: 40px;
+  --card-width-md: 56px;
+  --card-width-lg: 72px;
+  --card-height-sm: 56px;
+  --card-height-md: 80px;
+  --card-height-lg: 100px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+  color: #f5f5f5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #2a2a2a; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #444; }
+
+/* Custom range slider */
+input[type="range"] {
+  -webkit-appearance: none;
+  background: #2a2a2a;
+  border-radius: 2px;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 0 4px rgba(0,0,0,0.5);
+}

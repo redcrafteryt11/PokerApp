@@ -1,0 +1,17 @@
+{
+  "extends": "../tsconfig.node.json",
+  "compilerOptions": {
+    "outDir": "../out/server",
+    "rootDir": "../",
+    "composite": false
+  },
+  "include": [
+    "./**/*",
+    "../src/types/**/*",
+    "../src/poker/**/*",
+    "../src/lib/**/*"
+  ],
+  "exclude": [
+    "../src/poker/__tests__"
+  ]
+}
